@@ -1,0 +1,62 @@
+.vscode
+amun/__pycache__/
+*.pyc
+docs/build/**
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+*.bak
+*.tmp
+reports/
+data/
+models/*.model
+models/*.joblib
+models/*.pkl
+
+# Python environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.bak
+*.tmp
+.pytest_cache/
+.mypy_cache/
+temp/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated files
+*.pkl
+*.joblib
+*.model
+*-results.txt
+project_details.txt
+final_debug.txt
